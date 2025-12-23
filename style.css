@@ -1,0 +1,75 @@
+/* Общие стили */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0b0b2e;
+    color: #ffffff;
+    margin: 0;
+}
+
+/* Заголовки */
+h1 {
+    text-align: center;
+    color: #ffd700;
+}
+
+/* Меню */
+#menu {
+    background-color: #111144;
+    padding: 10px;
+    text-align: center;
+}
+
+#menu a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#menu a:hover {
+    color: #ffd700;
+}
+
+/* Блок с описанием */
+.content {
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+    background-color: rgba(255,255,255,0.1);
+    border-radius: 10px;
+}
+
+/* Таблица */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid white;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background-color: #333366;
+}
+
+/* Псевдоэлемент */
+h1::after {
+    content: " 🌌";
+}
+
+/* Фильтр */
+img {
+    display: block;
+    margin: auto;
+    width: 300px;
+    filter: drop-shadow(0 0 10px #ffd700);
+}
+
+/* Класс планеты */
+.planet {
+    color: #87cefa;
+    font-weight: bold;
+}
